@@ -1,23 +1,29 @@
 Hi, I am Jennifer Beckwith
 ## About Me
 
-I'm **Jennifer Beckwith, an **AI Governance, Risk, and Compliance Practitioner** focused on helping organizations responsibly evaluate, document, and govern AI systems.
+I am a CISA- and CGRC-certified professional with hands-on experience in IT compliance, SOX ITGC, IT audit, risk assessments, access governance and control assurance.
 
-My work focuses on practical AI governance: identifying AI risks, documenting AI use cases, assessing controls, reviewing vendor AI systems, supporting human oversight, and preparing governance evidence for leadership review.
+I am expanding my expertise into AI governance, responsible AI and AI risk management, leveraging my established GRC experience to support responsible AI adoption. My knowledge spans NIST AI RMF and the EU AI Act, with ongoing studies in ISO/IEC 42001 and AAIR exam preparation.
+
+Having developed an AI agent in my workplace, I continue to explore practical AI applications, governance workflows, risk assessments and AI assurance.
+
+Through this portfolio, I showcase practical approaches to making AI systems accountable, transparent, explainable, secure and compliant.
+
+I am keen on practical AI governance: identifying AI risks, documenting AI use cases, assessing controls, reviewing vendor AI systems, supporting human oversight, and preparing governance evidence for leadership review.
 
 I am building hands-on experience applying major AI governance frameworks, including:
 
-- **NIST AI Risk Management Framework**
-- **ISO/IEC 42001**
-- **EU AI Act**
+- NIST AI Risk Management Framework
+- ISO/IEC 42001
+- EU AI Act
 - Responsible AI and AI assurance concepts
 - AI risk, control, monitoring, and evidence practices
 
 I am especially interested in how organizations can safely deploy AI systems that affect people, business decisions, financial outcomes, compliance obligations, and trust.
 
-My goal is to support responsible AI adoption by helping organizations make AI systems more **governable, explainable, fair, accountable, monitored, and compliant**.
+My goal is to Bridge traditional IT governance and emerging AI governance to enable responsible innovation.
 
-## Core Areas of Interest
+Core Areas of Interest
 
 AI Governance** | AI policies, governance workflows, accountability, approvals, and oversight |
 AI Risk Management** | Risk identification, risk registers, mitigation planning, residual risk, and monitoring |
@@ -29,10 +35,9 @@ Human Oversight** | Human review triggers, escalation, override authority, and a
 AI Assurance** | Documentation, explainability, traceability, audit readiness, and governance evidence |
 
 ---
+ Featured AI Governance Portfolio Project
 
-## Featured AI Governance Portfolio Project
-
-### AI Governance Portfolio Project: Automated Loan Underwriting System
+AI Governance Portfolio Project: Automated Loan Underwriting System
 
 In this project, I acted as the **AI Governance Lead** for a fictional financial services company evaluating a high-risk AI-powered loan underwriting system.
 
